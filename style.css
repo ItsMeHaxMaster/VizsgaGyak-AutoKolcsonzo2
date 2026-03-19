@@ -1,0 +1,27 @@
+header {
+  background-image: url("./autokolcsonzo_fejlecbe.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 40vh;
+  margin: 0;
+}
+
+.index-nav {
+  background-color: rgba(0, 0, 0, 0.4);
+  color: white;
+  text-align: right;
+  max-width: fit-content;
+  padding: 0.8rem;
+  padding-left: 10rem;
+  border-radius: 5px;
+  margin: auto;
+  margin-left: 30%;
+}
+
+.btn-transparent {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+  border: 1px solid white !important;
+  color: white !important;
+  border: 1px solid white !important;
+}
