@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="hu">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,21 +8,19 @@
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <title>Autókölcsönző</title>
   </head>
+  <header>
+    <div class="index-nav">
+      <h2>Autókölcsönző nyílvántartó rendszer</h2>
+      <p>Reszponzív weboldal (Bootstrap + saját CSS)</p>
+      <a href="./autok_listaja.html" class="btn btn-light">Autók listája</a>
+      <a href="./uj_auto.html" class="btn btn-transparent">Új autó felvétele</a>
+    </div>
+  </header>
   <body>
-    <header>
-      <div class="index-nav">
-        <h1>Autókölcsönző nyílvántartó rendszer</h1>
-        <p>Reszponzív weboldal (Bootstrap + saját CSS)</p>
-        <a href="./autok_listaja.html" class="btn btn-light">Autók listája</a>
-        <a href="./uj_auto.html" class="btn btn-transparent"
-          >Új autó felvétele</a
-        >
-      </div>
-    </header>
-    <div class="container text-center mt-5 gap-1">
+    <div class="container mt-5 pr-5 pl-5">
       <div class="row">
         <div class="col">
-          <div class="card" style="width: 18rem">
+          <div class="card">
             <div class="card-body">
               <h5 class="card-title">Lista</h5>
               <p class="card-text">Kölcsönözhető autók listája</p>
@@ -33,7 +31,7 @@
           </div>
         </div>
         <div class="col">
-          <div class="card" style="width: 18rem">
+          <div class="card">
             <div class="card-body">
               <h5 class="card-title">Új autó</h5>
               <p class="card-text">Új autó rögzítése</p>
@@ -42,11 +40,13 @@
           </div>
         </div>
         <div class="col">
-          <div class="card" style="width: 18rem">
+          <div class="card">
             <div class="card-body">
               <h5 class="card-title">Képek</h5>
               <p class="card-text">Autók képeinek módosítása</p>
-              <a href="./kepek.html" class="btn btn-primary">Megnyitás</a>
+              <a href="./kep_modositas.html" class="btn btn-primary"
+                >Megnyitás</a
+              >
             </div>
           </div>
         </div>
