@@ -7,6 +7,10 @@ header {
   margin: 0;
 }
 
+nav {
+  background-color: black !important;
+}
+
 .index-nav {
   background-color: rgba(0, 0, 0, 0.4);
   color: white;
